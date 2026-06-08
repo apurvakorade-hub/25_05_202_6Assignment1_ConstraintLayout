@@ -1,0 +1,228 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/imgView"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="8dp"
+        android:contentDescription="@string/bitcode_logo"
+        android:scaleType="fitCenter"
+        android:src="@drawable/image_1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.598"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/welcome_to_bitcode"
+        android:textColor="@color/purple"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/imgView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/txtEnquiry"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/enquiry_form"
+        android:textColor="@color/blue"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/txtWelcome"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <TextView
+        android:id="@+id/txtName"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:text="@string/name"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/txtEnquiry"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/edtName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="3dp"
+        android:hint="@string/enter_name"
+        app:layout_constraintTop_toTopOf="@id/txtName"
+        app:layout_constraintStart_toEndOf="@id/txtName"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:inputType="text"/>
+
+
+    <TextView
+        android:id="@+id/txtPhone"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="@string/phone"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/txtName"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/edtPhone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="3dp"
+        android:hint="@string/enter_phone_number"
+        app:layout_constraintTop_toTopOf="@id/txtPhone"
+        app:layout_constraintStart_toEndOf="@id/txtPhone"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:inputType="phone"/>
+
+
+    <TextView
+        android:id="@+id/txtEmail"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="@string/email"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/txtPhone"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/edtEmail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:background="@drawable/edittext_bg"
+        android:hint="@string/enter_emailid"
+        android:padding="3dp"
+        app:layout_constraintTop_toTopOf="@id/txtEmail"
+        app:layout_constraintStart_toEndOf="@id/txtEmail"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:inputType="textEmailAddress"/>
+
+
+    <TextView
+        android:id="@+id/txtAddress"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="@string/address"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/txtEmail"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/edtAddress"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="3dp"
+        android:hint="@string/enter_your_address"
+        android:inputType="textShortMessage"
+        app:layout_constraintTop_toTopOf="@id/txtAddress"
+        app:layout_constraintStart_toEndOf="@id/txtAddress"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <TextView
+        android:id="@+id/txtCollege"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="@string/college"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/txtAddress"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/edtCollege"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="3dp"
+        android:inputType="text"
+        android:hint="@string/enter_college_company"
+        app:layout_constraintTop_toTopOf="@id/txtCollege"
+        app:layout_constraintStart_toEndOf="@id/txtCollege"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <TextView
+        android:id="@+id/txtTechnology"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="@string/technology"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/txtCollege"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/edtTechnology"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="3dp"
+        android:hint="@string/enter_technology"
+        android:inputType="text"
+        app:layout_constraintTop_toTopOf="@id/txtTechnology"
+        app:layout_constraintStart_toEndOf="@id/txtTechnology"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <TextView
+        android:id="@+id/txtYear"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="@string/year"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/txtTechnology"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/edtYear"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="3dp"
+        android:hint="@string/enter_the_year"
+        app:layout_constraintTop_toTopOf="@id/txtYear"
+        app:layout_constraintStart_toEndOf="@id/txtYear"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:inputType="date"/>
+
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="@string/submit"
+        app:layout_constraintTop_toBottomOf="@id/edtYear"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:backgroundTint="@color/blue"/>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

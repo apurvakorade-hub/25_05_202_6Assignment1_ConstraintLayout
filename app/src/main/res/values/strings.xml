@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">AssignmentConstraintLayout</string>
+    <string name="welcome_to_bitcode">Welcome To Bitcode!</string>
+    <string name="name">Name:</string>
+    <string name="enquiry_form">Enquiry Form</string>
+    <string name="enter_your_name">Enter your name:</string>
+    <string name="phone">Phone:</string>
+    <string name="enter_your_phone_number">enter your phone number</string>
+    <string name="email">Email:</string>
+    <string name="address">Address:</string>
+    <string name="college_company">College/Company:</string>
+    <string name="technology">Technology:</string>
+    <string name="year_of_passing">Year of Passing:</string>
+    <string name="passing_year">passing year</string>
+    <string name="submit">Submit!</string>
+    <string name="enter_college_company">Enter College/Company</string>
+    <string name="college">College:</string>
+    <string name="year">Year:</string>
+    <string name="enter_the_year">Enter the year</string>
+    <string name="enter_technology">Enter Technology</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="enter_phone_number">Enter Phone Number</string>
+    <string name="bitcode_logo">Bitcode Logo</string>
+    <string name="enter_emailid">Enter EmailID</string>
+    <string name="enter_your_address">Enter Your Address</string>
+
+
+</resources>
